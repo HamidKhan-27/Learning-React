@@ -336,16 +336,4 @@ Created a React application using separate components:
 - Rendering skills using `map()`.
 - Using default prop values.
 
-### 13. Quiz Result
-
-**Score: 5/5 – All Correct!**
-
-Successfully answered questions about:
-
-- Component naming
-- Props direction
-- Default props
-- Array rendering
-- Object properties
-
 ---

@@ -121,8 +121,4 @@ Created a Personal Introduction App.
 - `map()` renders lists.
 - `key` helps React identify list items.
 
-### Next Lesson
-
-- Components in Depth
-- Props
-- Component Reusability
+---
